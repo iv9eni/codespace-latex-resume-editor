@@ -1,0 +1,12 @@
+{
+    "files.autoSave": "off",
+    "latex-workshop.latex.autoBuild.run": "never",
+    "emeraldwalk.runonsave": {
+        "commands": [
+            {
+                "match": "main\\.tex$",
+                "cmd": "pdflatex ${file}"
+            }
+        ]
+    }
+}
