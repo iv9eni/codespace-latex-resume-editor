@@ -4,8 +4,8 @@
     "emeraldwalk.runonsave": {
         "commands": [
             {
-                "match": "main\\.tex$",
-                "cmd": "pdflatex ${file}"
+                "match": "resume\\.tex$",
+                "cmd": "bash -c \"pdflatex resume.tex && pdftoppm resume.pdf assets/resume -png -r 300 || true\""
             }
         ]
     }

@@ -7,7 +7,7 @@
             "command": "bash",
             "args": [
                 "-c",
-                "pdflatex ${file} && pdftoppm resume.pdf assets/resume -png -r 300"
+                "pdflatex resume.tex && pdftoppm resume.pdf assets/resume -png -r 300 || true"
             ],
             "group": {
                 "kind": "build",

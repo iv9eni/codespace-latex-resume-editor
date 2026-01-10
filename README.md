@@ -33,12 +33,25 @@ A repository for editing LaTeX resumes with automatic build configuration in VS 
 
 ### Installation (in Codespace)
 
-1. Install LaTeX if you haven't already:
+1. Run an update:
 
    ```bash
-   # Ubuntu/Debian
-   sudo apt-get install texlive-latex-base texlive-fonts-recommended texlive-latex-extra
+   # Ubuntu/Debian Image
+   sudo apt-get update
    ```
+
+2. Install LaTeX if you haven't already:
+
+   ```bash
+   # Ubuntu/Debian Image
+   sudo apt-get install texlive-latex-base texlive-fonts-recommended texlive-latex-extra poppler-utils
+   ```
+
+3. Go to "Extensions" tab on the left sidebar and find "Recommended" plugins and install:
+   - PDF Viewer
+   - Run on Save
+
+4. Should be good to go; copy & paste a template into .tex and hit save to start
 
 ## Usage
 
