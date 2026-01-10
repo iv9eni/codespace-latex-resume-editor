@@ -1,0 +1,23 @@
+# LaTeX temporary files
+*.aux
+*.log
+*.out
+
+# LaTeX build files
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.toc
+
+# Original PDF name (we use the renamed version)
+main.pdf
+
+# VS Code workspace specific files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/keybindings.json
+!.vscode/settings.json
+!.vscode/tasks.json
+
+# License
+LICENSE

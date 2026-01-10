@@ -1,0 +1,12 @@
+{
+    "files.autoSave": "off",
+    "latex-workshop.latex.autoBuild.run": "never",
+    "emeraldwalk.runonsave": {
+        "commands": [
+            {
+                "match": "resume\\.tex$",
+                "cmd": "bash -c \"pdflatex resume.tex && pdftoppm resume.pdf assets/resume -png -r 300 || true\""
+            }
+        ]
+    }
+}
