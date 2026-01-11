@@ -1,12 +1,24 @@
 {
     "files.autoSave": "off",
-    "latex-workshop.latex.autoBuild.run": "never",
-    "emeraldwalk.runonsave": {
-        "commands": [
-            {
-                "match": "resume\\.tex$",
-                "cmd": "bash -c \"pdflatex resume.tex && pdftoppm resume.pdf assets/resume -png -r 300 || true\""
-            }
-        ]
-    }
+    "latex-workshop.latex.autoBuild.run": "onSave",
+    "latex-workshop.latex.recipes": [
+        {
+            "name": "pdflatex",
+            "tools": [
+                "pdflatex"
+            ]
+        }
+    ],
+    "latex-workshop.latex.tools": [
+        {
+            "name": "pdflatex",
+            "command": "pdflatex",
+            "args": [
+                "-interaction=nonstopmode",
+                "-file-line-error",
+                "%DOC%"
+            ]
+        }
+    ],
+    "latex-workshop.view.pdf.viewer": "tab"
 }

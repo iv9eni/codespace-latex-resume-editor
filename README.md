@@ -48,10 +48,13 @@ A repository for editing LaTeX resumes with automatic build configuration in VS 
    ```
 
 3. Go to "Extensions" tab on the left sidebar and find "Recommended" plugins and install:
-   - PDF Viewer
-   - Run on Save
+   - LaTeX Workshop
 
-4. Should be good to go; copy & paste a template into .tex and hit save to start
+![Step 3](./assets/readme-2.png)
+
+4. Ctrl + Shift + P > Developer: Reload Window > Hit Enter (Return)
+
+![Step 4](./assets/readme-1.png)
 
 ## Usage
 
