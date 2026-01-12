@@ -28,7 +28,7 @@ A repository for editing LaTeX resumes with automatic build configuration in VS 
 ### Installation (in Codespace)
 
 1. Fork this code into a private repository
-2. Start a Codespace
+2. Start a Codespace and wait a little bit for the Codespace to download utilities needed for it to work
 3. Remember to backup your .tex file regularly
 
 ## Usage
