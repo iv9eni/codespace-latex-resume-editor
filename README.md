@@ -4,11 +4,7 @@ A professional resume created using LaTeX, with automatic build configuration in
 
 ## Resume Preview
 
-### Page 1
-![Resume Page 1](assets/resume-1.png)
-
-### Page 2
-![Resume Page 2](assets/resume-2.png)
+![Resume](assets/resume.png)
 
 ## Overview
 
@@ -27,34 +23,13 @@ A repository for editing LaTeX resumes with automatic build configuration in VS 
 
 ### Prerequisites
 
-- Visual Studio Code
-- LaTeX distribution (e.g., TexLive)
-- PDF viewer
+- Have a Github account
 
 ### Installation (in Codespace)
 
-1. Run an update:
-
-   ```bash
-   # Ubuntu/Debian Image
-   sudo apt-get update
-   ```
-
-2. Install LaTeX if you haven't already:
-
-   ```bash
-   # Ubuntu/Debian Image
-   sudo apt-get install texlive-latex-base texlive-fonts-recommended texlive-latex-extra poppler-utils
-   ```
-
-3. Go to "Extensions" tab on the left sidebar and find "Recommended" plugins and install:
-   - LaTeX Workshop
-
-![Step 3](./assets/readme-2.png)
-
-4. Ctrl + Shift + P > Developer: Reload Window > Hit Enter (Return)
-
-![Step 4](./assets/readme-1.png)
+1. Fork this code into a private repository
+2. Start a Codespace and wait a little bit for the Codespace to download utilities needed for it to work
+3. Remember to backup your .tex file regularly
 
 ## Usage
 
@@ -62,14 +37,18 @@ A repository for editing LaTeX resumes with automatic build configuration in VS 
 2. Save the file (Cmd+S/Ctrl+S)
 3. The PDF will automatically be generated as `resume.pdf`
 
+### Dark Mode
+
+- To turn off dark mode go to .vscode/settings.json and comment out line 24 ("latex-workshop.view.pdf.invert": 1.0)
+- Easy way to comment and uncomment lines of code is by selecting the line and pressing `ctrl+/` on Window or `cmd+/` on Mac
+
 ## File Structure
 
 - `resume.tex` - The main LaTeX source file
 - `resume.pdf` - The compiled PDF output
+- `.devcontainer/devcontainer.json` defines automated Codespace setup
 - `.vscode/extensions.json` - VS Code extensions you need to install to make it better
-- `.vscode/keybindings.json` - VS Code keyboard shortcuts
-- `.vscode/settings.json` - VS Code settings defining how to build the PDF
-- `.vscode/tasks.json` - VS Code build task configuration
+- `.vscode/settings.json` - LaTeX workshop settings
 - `.gitignore` - Git ignore rules for LaTeX temporary files
 
 ## Building Manually
