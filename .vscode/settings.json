@@ -5,7 +5,8 @@
         {
             "name": "pdflatex",
             "tools": [
-                "pdflatex"
+                "pdflatex",
+                "pdf2png"
             ]
         }
     ],
@@ -18,7 +19,16 @@
                 "-file-line-error",
                 "%DOC%"
             ]
+        },
+        {
+            "name": "pdf2png",
+            "command": "sh",
+            "args": [
+                "-c",
+                "pdftoppm -png -singlefile -r 300 %DOCFILE%.pdf assets/resume"
+            ]
         }
     ],
-    "latex-workshop.view.pdf.viewer": "tab"
+    "latex-workshop.view.pdf.viewer": "tab",
+    "latex-workshop.view.pdf.invert": 1.0
 }

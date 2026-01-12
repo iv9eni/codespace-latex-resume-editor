@@ -1,0 +1,14 @@
+{
+  "name": "Resume LaTeX Environment",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y texlive-latex-base texlive-fonts-recommended texlive-latex-extra poppler-utils",
+  
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "James-Yu.latex-workshop"
+      ]
+    }
+  }
+}
