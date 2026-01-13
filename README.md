@@ -1,23 +1,16 @@
-# LaTeX Resume
+# Overview
 
-A professional resume created using LaTeX, with automatic build configuration in VS Code mimicking Overleaf.
+A LaTeX editor you can run in Github Codespace to mimick Overleaf.
 
 ## Resume Preview
 
 ![Resume](assets/resume.png)
 
-## Overview
-
-A repository for editing LaTeX resumes with automatic build configuration in VS Code mimicking Overleaf.
 
 ## Features
 
-- Clean, professional LaTeX template
-- ATS (Applicant Tracking System) friendly
 - Automatic PDF generation on save
-- Proper UTF-8 character support
-- Hyperlinked contact information
-- Organized sections for experience, education, skills, and certifications
+- Live PDF viewer
 
 ## Setup
 
@@ -27,9 +20,8 @@ A repository for editing LaTeX resumes with automatic build configuration in VS 
 
 ### Installation (in Codespace)
 
-1. Fork this code into a private repository
-2. Start a Codespace and wait a little bit for the Codespace to download utilities needed for it to work
-3. Remember to backup your .tex file regularly
+1. Start a Codespace
+2. Remember to backup your .tex file regularly
 
 ## Usage
 
@@ -47,8 +39,7 @@ A repository for editing LaTeX resumes with automatic build configuration in VS 
 - `resume.tex` - The main LaTeX source file
 - `resume.pdf` - The compiled PDF output
 - `.devcontainer/devcontainer.json` defines automated Codespace setup
-- `.vscode/extensions.json` - VS Code extensions you need to install to make it better
-- `.vscode/settings.json` - LaTeX workshop settings
+- `.vscode/settings.json` - LaTeX Workshop settings and automations
 - `.gitignore` - Git ignore rules for LaTeX temporary files
 
 ## Building Manually
